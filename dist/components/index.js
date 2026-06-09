@@ -105,14 +105,14 @@ var Mindmap_default = ((opts) => {
     if (!fileData.mindmap) {
       return null;
     }
-    const portal = /* @__PURE__ */ u2("div", { class: "global-mindmap-outer", children: /* @__PURE__ */ u2(
+    const portal = /* @__PURE__ */ u2("div", { class: "global-mindmap mindmap", children: /* @__PURE__ */ u2("div", { class: "global-mindmap-outer", children: /* @__PURE__ */ u2(
       "div",
       {
         class: "global-mindmap-container",
         "data-cfg": JSON.stringify(globalOption),
         "data-mindmap": encodeURIComponent(JSON.stringify(fileData.mindmap))
       }
-    ) });
+    ) }) });
     if (mode === "button") {
       return /* @__PURE__ */ u2(S, { children: [
         /* @__PURE__ */ u2("div", { class: classNames(displayClass, "mindmap-button"), children: /* @__PURE__ */ u2("button", { class: "mindmap-icon", "aria-label": "Mindmap Toggle", children: button }) }),
@@ -120,7 +120,7 @@ var Mindmap_default = ((opts) => {
       ] });
     }
     if (mode === "global") {
-      return /* @__PURE__ */ u2("div", { class: classNames(displayClass, "global-mindmap mindmap"), children: portal });
+      return /* @__PURE__ */ u2("div", { class: displayClass, children: portal });
     }
     return /* @__PURE__ */ u2(S, { children: [
       /* @__PURE__ */ u2("div", { class: classNames(displayClass, "local-mindmap mindmap"), children: [

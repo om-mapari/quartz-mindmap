@@ -58,7 +58,7 @@
   },
   "dependencies": {
     "@quartz-community/types": "github:quartz-community/types",
-    "@quartz-community/utils": "github:quartz-community/types",
+    "@quartz-community/utils": "github:quartz-community/utils",
     "he": "^1.2.0",
     "markmap-common": "^0.17.0",
     "markmap-lib": "^0.17.0",

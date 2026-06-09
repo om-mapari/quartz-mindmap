@@ -118,12 +118,14 @@ export default ((opts?: Partial<MindmapOptions>) => {
     }
 
     const portal = (
-      <div class="global-mindmap-outer">
-        <div
-          class="global-mindmap-container"
-          data-cfg={JSON.stringify(globalOption)}
-          data-mindmap={encodeURIComponent(JSON.stringify(fileData.mindmap))}
-        ></div>
+      <div class="global-mindmap mindmap">
+        <div class="global-mindmap-outer">
+          <div
+            class="global-mindmap-container"
+            data-cfg={JSON.stringify(globalOption)}
+            data-mindmap={encodeURIComponent(JSON.stringify(fileData.mindmap))}
+          ></div>
+        </div>
       </div>
     );
 
@@ -141,7 +143,7 @@ export default ((opts?: Partial<MindmapOptions>) => {
     }
 
     if (mode === "global") {
-      return <div class={classNames(displayClass, "global-mindmap mindmap")}>{portal}</div>;
+      return <div class={displayClass}>{portal}</div>;
     }
 
     return (
