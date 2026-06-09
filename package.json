@@ -1,0 +1,136 @@
+{
+  "name": "@quartz-community/quartz-mindmap",
+  "version": "1.0.0",
+  "description": "Mindmap plugin for Quartz 5 using Markmap",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "license": "MIT",
+  "author": "Quartz Community",
+  "homepage": "https://quartz.jzhao.xyz",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/quartz-community/quartz-mindmap"
+  },
+  "keywords": [
+    "quartz",
+    "quartz-plugin",
+    "mindmap",
+    "markmap"
+  ],
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./types": {
+      "types": "./dist/types.d.ts",
+      "import": "./dist/types.js"
+    },
+    "./components": {
+      "types": "./dist/components/index.d.ts",
+      "import": "./dist/components/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "preact": "^10.0.0",
+    "vfile": "^6.0.3"
+  },
+  "peerDependenciesMeta": {
+    "preact": {
+      "optional": false
+    },
+    "vfile": {
+      "optional": true
+    }
+  },
+  "dependencies": {
+    "@quartz-community/types": "github:quartz-community/types",
+    "@quartz-community/utils": "github:quartz-community/types",
+    "he": "^1.2.0",
+    "markmap-common": "^0.17.0",
+    "markmap-lib": "^0.17.0",
+    "markmap-toolbar": "^0.17.0",
+    "markmap-view": "^0.17.0"
+  },
+  "devDependencies": {
+    "@types/he": "^1.1.4",
+    "@types/node": "^24.10.0",
+    "sass": "^1.97.3",
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.3"
+  },
+  "quartz": {
+    "name": "quartz-mindmap",
+    "displayName": "Mindmap",
+    "category": [
+      "transformer",
+      "component"
+    ],
+    "version": "1.0.0",
+    "quartzVersion": ">=5.0.0",
+    "dependencies": [],
+    "defaultOrder": 50,
+    "defaultEnabled": true,
+    "defaultOptions": {
+      "mode": "view",
+      "localOptions": {
+        "colorFreezeLevel": 2,
+        "duration": 500,
+        "maxWidth": 0,
+        "initialExpandLevel": -1,
+        "zoom": true,
+        "pan": true,
+        "spacingHorizontal": 80,
+        "spacingVertical": 5,
+        "scrollForPan": false,
+        "zoomInIcon": true,
+        "zoomOutIcon": true,
+        "resetIcon": true,
+        "recurseIcon": false,
+        "showMindmapOnAllPages": true
+      },
+      "globalOptions": {
+        "colorFreezeLevel": 2,
+        "duration": 500,
+        "maxWidth": 0,
+        "initialExpandLevel": -1,
+        "zoom": true,
+        "pan": true,
+        "spacingHorizontal": 80,
+        "spacingVertical": 7,
+        "paddingX": 20,
+        "scrollForPan": false,
+        "zoomInIcon": true,
+        "zoomOutIcon": true,
+        "resetIcon": true,
+        "recurseIcon": true,
+        "expandIcon": true,
+        "closeIcon": true
+      }
+    },
+    "components": {
+      "Mindmap": {
+        "displayName": "Mindmap",
+        "defaultPosition": "right",
+        "defaultPriority": 25
+      }
+    }
+  },
+  "engines": {
+    "node": ">=22",
+    "npm": ">=10.9.2"
+  }
+}
